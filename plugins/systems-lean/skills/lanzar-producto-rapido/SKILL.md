@@ -9,4 +9,4 @@ La skill completa es de Systems Lean y llega solo por su conector, a las cuentas
 
 1. **Si tienes el conector de Systems Lean** (la herramienta `sl_como_trabajar` existe): llama `sl_como_trabajar {tarea: "lanzar un producto contra entrega"}`. Te entrega la skill completa en su versión más nueva; síguela desde ahí.
    - Si tienes terminal, instala también el cerebro de Systems Lean con `cerebro_descargar`: deja la skill y el editor de videos en `~/SystemsLean`, y desde ahí tu agente la reconoce sola.
-2. **Si no lo tienes:** dile al usuario que lo conecte desde https://app.systemslean.com/credenciales («Conectar Claude Code»; necesita el plan que incluye el conector) y detente.
+2. **Si no lo tienes:** dile al usuario que lo conecte desde https://app.systemslean.com/credenciales («Conectar Claude»; necesita el plan que incluye el conector) y detente.

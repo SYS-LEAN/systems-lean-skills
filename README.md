@@ -9,7 +9,7 @@ Las skills para trabajar con la app [Systems Lean](https://app.systemslean.com) 
 
 ## Cómo tenerlas
 1. Una cuenta de Systems Lean con el plan que incluye el conector.
-2. El conector agregado en tu agente: en https://app.systemslean.com/credenciales → «Conectar Claude Code» está la dirección y los pasos.
+2. El conector agregado en tu agente: en https://app.systemslean.com/credenciales → «Conectar Claude» está la dirección y los pasos.
 3. Pídele a tu agente lo que quieres hacer («lanza este producto», «publícalo en Marketplace»). El conector le entrega la skill en ese momento, en su versión más nueva. Si tu agente tiene terminal, el conector también le instala el cerebro de Systems Lean en `~/SystemsLean`, con las skills y el editor de videos.
 
 ## Si instalaste el plugin `systems-lean` de este repositorio
